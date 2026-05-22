@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="New carrier paperwork">
+  <rect width="640" height="360" rx="18" fill="#082b43"/>
+  <rect x="122" y="54" width="260" height="252" rx="18" fill="#f6fbff"/>
+  <rect x="160" y="100" width="150" height="14" rx="7" fill="#093C5D"/>
+  <rect x="160" y="142" width="178" height="12" rx="6" fill="#9db4c1"/>
+  <rect x="160" y="174" width="126" height="12" rx="6" fill="#9db4c1"/>
+  <rect x="160" y="206" width="160" height="12" rx="6" fill="#9db4c1"/>
+  <circle cx="440" cy="218" r="72" fill="#4BB8FA" opacity=".95"/>
+  <path d="M402 218l28 28 58-68" fill="none" stroke="#f6fbff" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Dispatch growth chart">
+  <rect width="640" height="360" rx="18" fill="#082b43"/>
+  <rect x="82" y="74" width="476" height="218" rx="18" fill="#0d3552" stroke="#4BB8FA"/>
+  <path d="M126 238l82-66 76 28 94-104 122 52" fill="none" stroke="#4BB8FA" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M126 260h388" stroke="#d9f3ff" stroke-width="6" opacity=".45" stroke-linecap="round"/>
+  <circle cx="378" cy="96" r="28" fill="#d9f3ff"/>
+  <path d="M378 80v34M363 96h30" stroke="#093C5D" stroke-width="8" stroke-linecap="round"/>
+</svg>

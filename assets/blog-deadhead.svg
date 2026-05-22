@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Route planning map">
+  <rect width="640" height="360" rx="18" fill="#082b43"/>
+  <path d="M72 260C150 164 238 286 318 174c74-104 154-32 250-118" fill="none" stroke="#4BB8FA" stroke-width="10" stroke-linecap="round"/>
+  <path d="M90 216c92-42 156 10 236-44 78-52 132-72 220-38" fill="none" stroke="#d9f3ff" stroke-width="5" opacity=".55" stroke-linecap="round"/>
+  <g fill="#082b43" stroke="#4BB8FA" stroke-width="6"><circle cx="72" cy="260" r="18"/><circle cx="318" cy="174" r="18"/><circle cx="568" cy="56" r="18"/></g>
+  <rect x="70" y="72" width="170" height="52" rx="14" fill="#0d3552" stroke="#4BB8FA"/>
+  <rect x="94" y="94" width="96" height="10" rx="5" fill="#e9f8ff"/>
+</svg>

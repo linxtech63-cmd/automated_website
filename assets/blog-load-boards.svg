@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Dispatch load board screen">
+  <rect width="640" height="360" rx="18" fill="#082b43"/>
+  <rect x="64" y="56" width="512" height="248" rx="20" fill="#0d3552" stroke="#4BB8FA" opacity=".95"/>
+  <rect x="96" y="94" width="160" height="16" rx="8" fill="#e9f8ff"/>
+  <g fill="#123f60"><rect x="96" y="136" width="448" height="42" rx="10"/><rect x="96" y="194" width="448" height="42" rx="10"/><rect x="96" y="252" width="448" height="26" rx="10"/></g>
+  <g fill="#4BB8FA"><rect x="396" y="149" width="80" height="14" rx="7"/><rect x="396" y="207" width="98" height="14" rx="7"/></g>
+  <g fill="#d9f3ff"><rect x="126" y="149" width="138" height="12" rx="6"/><rect x="126" y="207" width="172" height="12" rx="6"/></g>
+</svg>

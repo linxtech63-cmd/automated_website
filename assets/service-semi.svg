@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Semi truck on interstate">
+  <rect width="640" height="360" rx="18" fill="#082b43"/>
+  <path d="M0 258h640v102H0z" fill="#0f4d73"/>
+  <path d="M26 294h588" stroke="#d9f3ff" stroke-width="8" opacity=".55" stroke-dasharray="64 30"/>
+  <rect x="80" y="178" width="330" height="84" rx="10" fill="#f6fbff"/>
+  <path d="M410 190h82c19 0 36 10 45 26l34 58H410z" fill="#d9e9f2"/>
+  <path d="M494 210h32l25 40h-57z" fill="#4BB8FA"/>
+  <rect x="110" y="202" width="202" height="18" rx="9" fill="#b8c9d4"/>
+  <circle cx="150" cy="288" r="28" fill="#061724"/><circle cx="150" cy="288" r="11" fill="#6b8090"/>
+  <circle cx="438" cy="288" r="28" fill="#061724"/><circle cx="438" cy="288" r="11" fill="#6b8090"/>
+  <path d="M80 262h490" stroke="#4BB8FA" stroke-width="6" stroke-linecap="round"/>
+</svg>

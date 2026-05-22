@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Reefer trailer with cold freight symbol">
+  <rect width="640" height="360" rx="18" fill="#082b43"/>
+  <circle cx="498" cy="92" r="76" fill="#4BB8FA" opacity=".24"/>
+  <path d="M76 214h326c24 0 43 19 43 43v14H52v-34c0-13 11-23 24-23z" fill="#f6fbff"/>
+  <path d="M445 214h72c17 0 32 8 42 21l33 47H445z" fill="#d9e9f2"/>
+  <path d="M520 232h28l23 32h-51z" fill="#4BB8FA"/>
+  <g stroke="#4BB8FA" stroke-width="9" stroke-linecap="round">
+    <path d="M225 120v70M190 138l70 34M260 138l-70 34"/>
+  </g>
+  <rect x="96" y="237" width="214" height="18" rx="9" fill="#c7d6df"/>
+  <circle cx="136" cy="288" r="28" fill="#061724"/><circle cx="136" cy="288" r="11" fill="#6b8090"/>
+  <circle cx="466" cy="288" r="28" fill="#061724"/><circle cx="466" cy="288" r="11" fill="#6b8090"/>
+  <path d="M52 271h540" stroke="#4BB8FA" stroke-width="6" stroke-linecap="round"/>
+</svg>

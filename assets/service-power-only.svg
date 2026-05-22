@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Power only tractor ready for trailer">
+  <rect width="640" height="360" rx="18" fill="#082b43"/>
+  <path d="M90 230h136c18 0 34 10 43 25l16 28H72v-35c0-10 8-18 18-18z" fill="#f6fbff"/>
+  <path d="M226 188h96c16 0 31 8 40 21l50 74H285l-16-28c-9-15-25-25-43-25z" fill="#d9e9f2"/>
+  <path d="M326 210h34l34 48h-68z" fill="#4BB8FA"/>
+  <path d="M430 243h146" stroke="#b8c9d4" stroke-width="16" stroke-linecap="round" stroke-dasharray="24 20"/>
+  <circle cx="142" cy="288" r="28" fill="#061724"/><circle cx="142" cy="288" r="11" fill="#6b8090"/>
+  <circle cx="300" cy="288" r="28" fill="#061724"/><circle cx="300" cy="288" r="11" fill="#6b8090"/>
+  <path d="M72 284h520" stroke="#4BB8FA" stroke-width="6" stroke-linecap="round"/>
+</svg>

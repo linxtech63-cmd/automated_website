@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Flatbed truck carrying freight">
+  <rect width="640" height="360" rx="18" fill="#082b43"/>
+  <path d="M0 242c118-56 234-35 330-12 112 26 197 8 310-50v180H0z" fill="#0f4d73"/>
+  <rect x="84" y="178" width="224" height="70" rx="8" fill="#b8c9d4"/>
+  <rect x="326" y="202" width="112" height="46" rx="8" fill="#d9e9f2"/>
+  <path d="M62 250h418" stroke="#f6fbff" stroke-width="16" stroke-linecap="round"/>
+  <path d="M480 214h76c17 0 33 8 43 22l30 43H480z" fill="#d9e9f2"/>
+  <path d="M552 231h28l22 31h-50z" fill="#4BB8FA"/>
+  <circle cx="140" cy="288" r="28" fill="#061724"/><circle cx="140" cy="288" r="11" fill="#6b8090"/>
+  <circle cx="494" cy="288" r="28" fill="#061724"/><circle cx="494" cy="288" r="11" fill="#6b8090"/>
+  <path d="M72 270h534" stroke="#4BB8FA" stroke-width="6" stroke-linecap="round"/>
+</svg>
